@@ -1,6 +1,7 @@
 import SectionTitle from "./SectionTitle";
 import { supportGroups } from "./data";
 import styles from "./hojin-detail.module.css";
+import Icon from "./Icon";
 
 export default function SupportOverview() {
   return (
@@ -12,15 +13,9 @@ export default function SupportOverview() {
             <h3>{group.title}</h3>
             <div className={styles.supportItems}>
               {group.items.map((item, index) => (
-                <div key={item}>
-                  <span className={styles.supportIcon}>
-                    {groupIndex === 0
-                      ? ["⌂", "▣", "□"][index]
-                      : groupIndex === 1
-                        ? ["♧", "▥", "▤"][index]
-                        : ["☎", "⌂", "♙"][index]}
-                  </span>
-                  <p>{item}</p>
+                <div key={item.title} className={styles.supportItem}>
+                  <Icon name={item.icon} size={40}/>
+                  <p>{item.title}</p>
                   {index < group.items.length - 1 && groupIndex < 2 && <b>›</b>}
                 </div>
               ))}

@@ -3,7 +3,7 @@ import styles from "./connect.module.css";
 export default function Hero() {
   return (
     <section className={styles.hero}>
-      <div className={styles.heroImage} />
+      <div className={styles.heroImage} aria-hidden="true" />
 
       <div className={styles.heroCopy}>
         <h1>

@@ -33,10 +33,8 @@ const defaultNavItems: HeaderNavItem[] = [
   { label: "トップ", href: "/" },
   { label: "個人・ご家族の方へ", href: "/personal" },
   { label: "法人・福祉関係者の方へ", href: "/hojin" },
-  { label: "サービス内容", href: "/service" },
-  { label: "活用事例", href: "/case" },
-  { label: "選ばれる理由", href: "/reason" },
-  { label: "ご依頼の流れ", href: "/flow" },
+  { label: "居宅支援事業所コネクト", href:"/connect" },
+  { label: "会社概要", href: "/company-profile" },
 ];
 
 export default function Header({

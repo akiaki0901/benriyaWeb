@@ -1,6 +1,6 @@
 import type React from "react";
 
-type IconName =
+export type IconName =
   | "phone"
   | "people"
   | "heart"
@@ -12,11 +12,12 @@ type IconName =
   | "handshake"
   | "building"
   | "mail"
-  | "clock";
+  | "clock"
+  | "vacant";
 
 const paths: Record<IconName, React.ReactNode> = {
   phone: (
-    <path d="M6.6 2.8 9 7.5 6.9 9c1.5 3 3.9 5.4 6.9 6.9l1.5-2.1 4.7 2.4-.9 4.1c-.2.9-1 1.5-1.9 1.5C9 21.8 2.2 15 2.2 6.6c0-.9.6-1.7 1.5-1.9l2.9-.7Z" />
+    <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
   ),
   people: (
     <>
@@ -30,8 +31,16 @@ const paths: Record<IconName, React.ReactNode> = {
   ),
   home: (
     <>
-      <path d="m3 11 9-7 9 7v10H3Z" />
-      <path d="M9 21v-7h6v7M8 9h.01M16 9h.01" />
+      <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+      <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+    </>
+  ),
+  vacant: (
+    <>
+      <path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" />
+      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" />
+      <path d="M6 13h12" />
+      <path d="M6 17h12" />
     </>
   ),
   truck: (
@@ -43,32 +52,49 @@ const paths: Record<IconName, React.ReactNode> = {
   ),
   clean: (
     <>
-      <path d="m4 21 5-5M8 17l9-14 3 2-8 14Z" />
-      <path d="M3 8h5M5.5 5.5v5M16 15h5M18.5 12.5v5" />
+      <path d="M13.5 10.5 22 2" />
+      <path d="M14.734 13.841a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.421-.314l-7.657 4.461A1 1 0 002.3 15.3l6.403 6.403a1 1 0 001.571-.204z" />
+      <path d="m5 18 2-2" />
+      <path d="m7.699 10.7 5.602 5.601" />
     </>
   ),
   tools: (
     <>
-      <path d="m14 6 4-4 4 4-4 4M13 7 3 17l4 4 10-10" />
-      <path d="m3 3 5 5M5 1l4 4" />
+      <rect width="16" height="6" x="2" y="2" rx="2" />
+      <path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+      <rect width="4" height="6" x="8" y="16" rx="1" />
     </>
   ),
   document: (
     <>
-      <path d="M5 2h10l4 4v16H5Z" />
-      <path d="M15 2v5h5M8 12h8M8 16h8" />
+      <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path d="M7 8h8" />
+      <path d="M7 12h10" />
+      <path d="M7 16h6" />
     </>
   ),
   handshake: (
     <>
-      <path d="m8 12 3 3c1 1 2.5-.5 1.5-1.5l-2-2M3 8l4-3 4 3 2-1 4 4" />
-      <path d="m3 8-2 5 4 2 2-3M21 8l2 5-4 2-2-3M8 16l2 2M6 17l2 2" />
+      <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+      <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+      <path d="m21 3 1 11h-2" />
+      <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+      <path d="M3 4h8" />
     </>
   ),
   building: (
     <>
-      <path d="M5 22V3h14v19M2 22h20" />
-      <path d="M9 7h2M14 7h2M9 11h2M14 11h2M10 22v-5h4v5" />
+      <path d="M12 10h.01" />
+      <path d="M12 14h.01" />
+      <path d="M12 6h.01" />
+      <path d="M16 10h.01" />
+      <path d="M16 14h.01" />
+      <path d="M16 6h.01" />
+      <path d="M8 10h.01" />
+      <path d="M8 14h.01" />
+      <path d="M8 6h.01" />
+      <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" />
+      <rect x="4" y="2" width="16" height="20" rx="2" />
     </>
   ),
   mail: (

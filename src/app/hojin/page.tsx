@@ -2,8 +2,10 @@ import HojinClient from "@/components/hojin/HojinClient";
 import Pagelayout from "@/components/Pagelayout";
 
 export const metadata={
-  title: "プロジェクトホープ | トップ",
-  description: "困ったときの吉岡便利屋!どんなことでも相談ください!!"
+  title: "施設総合サービスアトラス",
+  description: `施設・ケアマネジャー・民生委員・自治体・士業など、
+福祉に携わる皆さまのパートナーとして、
+住まいと暮らしのあらゆるお困りごとをサポートします。`
 }
 
 export default function Home() {

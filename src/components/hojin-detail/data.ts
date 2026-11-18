@@ -1,3 +1,5 @@
+import type { IconName } from "./Icon";
+
 export const featuredServices = [
   {
     number: "1",
@@ -41,25 +43,63 @@ export const concerns = [
   ["key", "複数の業者に依頼する時間や手間を減らしたい"],
 ] as const;
 
-export const supportGroups = [
+export const supportGroups:{
+  title:string;
+  items:{
+    title:string,
+    icon:IconName
+  }[]
+}[] = [
   {
     title: "入退去のトータルサポート",
     items: [
-      "片付け・分別・処分・買取",
-      "引っ越し・搬出・一時保管",
-      "清掃・原状回復・次の入居へ",
+      {
+        title:"片付け・分別・処分・買取",
+        icon:"cap"
+      },
+      {
+        title:"引っ越し・搬出・一時保管",
+        icon:"truck"
+      },
+      {
+        title:"清掃・原状回復・次の入居へ",
+        icon:"clean"
+      }
+      
     ],
   },
   {
     title: "居室の原状回復サポート",
-    items: ["クリーニング", "壁紙張り替え・補修", "床材の補修・張り替え"],
+    items: [
+      {
+        title:"クリーニング",
+        icon:"clean"
+      },
+      {
+        title:"壁紙張り替え・補修",
+        icon:"tools"
+      },
+      {
+        title:"床材の補修・張り替え",
+        icon:"floor"
+      }
+      ],
   },
   {
     title: "その他の“誰に頼めばいい？”もお任せ",
     items: [
-      "設備の修繕・交換",
-      "空き家の管理・見守り",
-      "蜂の巣・害虫・消臭・除菌 など",
+      {
+        title:"設備の修繕・交換",
+        icon:"hammer"
+      },
+      {
+        title:"空き家の管理・見守り",
+        icon:"vacant"
+      },
+      {
+        title:"蜂の巣・害虫・消臭・除菌 など",
+        icon:"spray"
+      },
     ],
   },
 ] as const;

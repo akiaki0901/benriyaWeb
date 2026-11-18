@@ -1,13 +1,17 @@
 .page {
-  --navy: #263e49;
-  --orange: #e66022;
-  --orange-dark: #c94713;
+  --navy: #173744;
+  --orange: #df6024;
+  --orange-dark: #bf4815;
   --cream: #fff7f0;
-  --border: #dde2df;
+  --cream-deep: #f9eadd;
+  --green: #647454;
+  --ink: #26363d;
+  --muted: #66747a;
+  --border: #dde3df;
   width: 100%;
   overflow: hidden;
   background: #fff;
-  color: #243238;
+  color: var(--ink);
   font-family:
     "Noto Sans JP", "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
 }
@@ -16,74 +20,113 @@
   box-sizing: border-box;
 }
 
-.section {
-  width: min(100%, 1440px);
-  margin: 0 auto;
-  padding: 30px clamp(18px, 3.5vw, 52px);
-}
-
 /* Hero */
 
 .hero {
   position: relative;
-  min-height: clamp(360px, 38vw, 550px);
+  min-height: clamp(390px, 39vw, 570px);
   overflow: hidden;
-  background: #fbfaf7;
+  background: #faf8f4;
 }
 
 .heroImage {
   position: absolute;
   inset: 0;
-  background: url("/img-connect/connect-hero.png") center / cover no-repeat;
+  background: url("/img-connect/connect-hero.png") 66% center / cover no-repeat;
 }
 
 .heroImage::after {
-  content: "";
   position: absolute;
+  content: "";
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(255, 255, 255, 0.98) 0%,
-    rgba(255, 255, 255, 0.93) 30%,
-    rgba(255, 255, 255, 0.38) 52%,
-    transparent 68%
+    rgba(255, 255, 255, 0.99) 0%,
+    rgba(255, 255, 255, 0.94) 31%,
+    rgba(255, 255, 255, 0.48) 52%,
+    rgba(255, 255, 255, 0) 70%
   );
 }
 
 .heroCopy {
   position: relative;
   z-index: 1;
-  width: min(720px, 60%);
-  padding: clamp(65px, 8vw, 120px) clamp(28px, 6vw, 95px);
+  width: min(740px, 61%);
+  padding: clamp(72px, 8vw, 122px) clamp(28px, 6vw, 94px);
 }
 
 .heroCopy h1 {
   margin: 0;
   color: var(--orange);
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: clamp(29px, 3vw, 46px);
-  line-height: 1.55;
-  letter-spacing: 0.04em;
+  font-size: clamp(28px, 3vw, 46px);
+  line-height: 1.58;
+  letter-spacing: 0.045em;
+  text-shadow: 0 1px 0 #fff;
 }
 
 .heroCopy p {
-  margin: 22px 0 0;
-  color: #283339;
+  margin: 24px 0 0;
+  color: #2d3a40;
   font-size: clamp(13px, 1.15vw, 17px);
   font-weight: 700;
-  line-height: 1.8;
+  line-height: 1.9;
+}
+
+/* Shared sections */
+
+.supportSection,
+.contentArea {
+  width: min(100%, 1380px);
+  margin: 0 auto;
+}
+
+.supportSection {
+  padding: clamp(38px, 5vw, 66px) clamp(18px, 4vw, 54px);
+}
+
+.contentArea {
+  padding: 0 clamp(12px, 3vw, 38px) clamp(42px, 6vw, 76px);
+}
+
+.panelSection {
+  margin-top: 22px;
+  padding: clamp(28px, 4vw, 48px);
+  border: 1px solid #ebe4dc;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fffdfb, var(--cream));
+  box-shadow: 0 10px 30px rgba(54, 47, 39, 0.055);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: clamp(22px, 3vw, 34px);
+  text-align: center;
+}
+
+.sectionTitle span {
+  width: 34px;
+  height: 1px;
+  background: var(--orange);
+  transform: rotate(45deg);
+}
+
+.sectionTitle span:last-child {
+  transform: rotate(-45deg);
+}
+
+.sectionTitle h2 {
+  margin: 0;
+  color: var(--navy);
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(23px, 2.35vw, 34px);
+  letter-spacing: 0.08em;
 }
 
 /* Support services */
-
-.sectionTitle {
-  margin: 0 0 22px;
-  color: #202c31;
-  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: clamp(23px, 2.35vw, 35px);
-  letter-spacing: 0.08em;
-  text-align: center;
-}
 
 .supportGrid {
   display: grid;
@@ -93,138 +136,426 @@
 
 .supportCard {
   display: flex;
-  min-height: 160px;
+  min-height: 165px;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   padding: 20px 12px;
   border: 1px solid var(--border);
-  border-radius: 9px;
+  border-radius: 12px;
   background: #fff;
-  color: var(--orange);
-  box-shadow: 0 4px 12px rgba(38, 56, 54, 0.06);
+  box-shadow: 0 5px 16px rgba(38, 56, 54, 0.065);
   text-align: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.supportCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(38, 56, 54, 0.1);
+}
+
+.supportIcon,
+.serviceIcon {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff3eb;
+  color: var(--orange);
+}
+
+.supportIcon {
+  width: 72px;
+  height: 72px;
 }
 
 .supportCard h3 {
-  margin: 12px 0 0;
-  color: #243238;
+  margin: 13px 0 0;
+  color: var(--ink);
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
   font-size: clamp(13px, 1.18vw, 18px);
   line-height: 1.55;
-  white-space: pre-line;
 }
 
-/* Bottom panels */
-
-.bottomArea {
-  display: grid;
-  width: min(calc(100% - 36px), 1370px);
-  grid-template-columns: 1.45fr 1fr;
-  gap: 18px;
-  margin: 0 auto 32px;
-  padding: 24px;
-  border-radius: 12px;
-  background: var(--cream);
-}
-
-.benefits,
-.consultations {
-  min-width: 0;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.68);
-}
+/* Benefits */
 
 .benefits {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
   overflow: hidden;
+  grid-template-columns: 1.08fr 1fr;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: #fff;
 }
 
 .benefitText {
-  padding: 24px;
+  display: flex;
+  align-items: center;
+  padding: clamp(24px, 4vw, 48px);
 }
 
-.benefits h2,
-.consultations h2 {
-  margin: 0 0 15px;
-  color: #26383e;
-  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: clamp(20px, 1.8vw, 28px);
-}
-
-.benefits ul,
-.consultations ul {
+.checkList {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.benefits li,
-.consultations li {
-  margin: 8px 0;
-  color: #303d42;
-  font-size: clamp(11px, 0.9vw, 14px);
+.checkList li {
+  position: relative;
+  margin: 0;
+  padding: 10px 0 10px 34px;
+  border-bottom: 1px dashed #e1e5e2;
+  color: #354248;
+  font-size: clamp(13px, 1.05vw, 16px);
   font-weight: 700;
-  line-height: 1.55;
+  line-height: 1.7;
 }
 
-.benefits li::first-letter,
-.consultations li::first-letter {
+.checkList li:last-child {
+  border-bottom: 0;
+}
+
+.checkList li::before {
+  position: absolute;
+  top: 11px;
+  left: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff1e9;
   color: var(--orange);
+  content: "✓";
+  font-size: 13px;
+  line-height: 22px;
+  text-align: center;
 }
 
-.benefits img {
+.benefitImage {
+  display: block;
   width: 100%;
   height: 100%;
-  min-height: 220px;
+  min-height: 330px;
   object-fit: cover;
 }
 
-.consultations {
-  padding: 24px 28px;
+/* Services */
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
 }
 
-.consultations button {
-  display: flex;
-  min-width: 180px;
+.serviceCard {
+  position: relative;
+  display: grid;
+  min-height: 150px;
+  grid-template-columns: auto 1fr;
   align-items: center;
-  justify-content: center;
-  gap: 18px;
-  margin: 18px auto 0;
-  padding: 9px 22px;
-  border: 1px solid var(--orange);
-  border-radius: 999px;
+  gap: 17px;
+  overflow: hidden;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
   background: #fff;
-  color: var(--orange-dark);
-  cursor: pointer;
+}
+
+.serviceCard:last-child {
+  grid-column: 1 / -1;
+}
+
+.cardNumber {
+  position: absolute;
+  top: -10px;
+  right: 9px;
+  color: rgba(223, 96, 36, 0.09);
+  font-size: 62px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.serviceIcon {
+  width: 60px;
+  height: 60px;
+}
+
+.serviceCard h3 {
+  position: relative;
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(17px, 1.45vw, 22px);
+}
+
+.serviceCard p {
+  position: relative;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Profile */
+
+.profilePanel {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.75fr) minmax(0, 1.25fr);
+  gap: 20px;
+}
+
+.profileSummary,
+.messageBox {
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: #fff;
+}
+
+.profileSummary {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(24px, 3vw, 36px);
+}
+
+.profileVisual {
+  display: grid;
+  width: 130px;
+  height: 154px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 65px 65px 18px 18px;
+  background: linear-gradient(160deg, #f7eadd, #fff8f1);
+  color: var(--orange);
+}
+
+.profileDetails {
+  flex: 1;
+}
+
+.profileDetails p,
+.qualificationRow {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 10px;
+  margin: 0;
+  padding: 11px 0;
+  border-bottom: 1px solid #ecefec;
+}
+
+.profileDetails p:last-child {
+  border-bottom: 0;
+}
+
+.profileDetails span,
+.qualificationRow > span {
+  color: var(--muted);
+  font-size: 12px;
   font-weight: 700;
 }
 
-.consultations button span {
-  font-size: 20px;
+.profileDetails strong {
+  color: var(--navy);
+  font-size: 16px;
+}
+
+.qualificationRow ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.qualificationRow li {
+  margin-bottom: 5px;
+  color: #354248;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.qualificationRow li::before {
+  margin-right: 6px;
+  color: var(--orange);
+  content: "・";
+}
+
+.messageBox {
+  padding: clamp(25px, 3vw, 40px);
+}
+
+.messageBox h2 {
+  margin: 0 0 18px;
+  color: var(--navy);
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(20px, 1.8vw, 27px);
+}
+
+.messageBox h2::after {
+  display: block;
+  width: 54px;
+  height: 2px;
+  margin-top: 10px;
+  background: var(--orange);
+  content: "";
+}
+
+.messageBox p {
+  margin: 0;
+  color: #455259;
+  font-size: clamp(13px, 1vw, 15px);
+  line-height: 2.05;
+}
+
+/* Flow */
+
+.flowChart {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flowStep {
+  position: relative;
+  display: flex;
+  min-height: 152px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 10px 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--orange);
+  text-align: center;
+}
+
+.flowStep:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: -18px;
+  color: var(--orange);
+  content: "›";
+  font-size: 28px;
   line-height: 1;
+  transform: translateY(-50%);
+}
+
+.flowNumber {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  color: #a8b0ab;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.flowStep p {
+  margin: 12px 0 0;
+  color: var(--ink);
+  font-size: clamp(11px, 0.9vw, 14px);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.flowNote {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Q&A */
+
+.consultationList {
+  display: grid;
+  gap: 13px;
+}
+
+.consultationCard {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.question,
+.answer {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: start;
+  gap: 10px;
+  padding: 17px 22px;
+}
+
+.question {
+  background: #f4f3eb;
+}
+
+.question span,
+.answer span {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.question span {
+  background: var(--green);
+  color: #fff;
+}
+
+.answer span {
+  background: #fff0e7;
+  color: var(--orange-dark);
+}
+
+.question h3 {
+  margin: 4px 0 0;
+  color: var(--navy);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.answer p {
+  margin: 4px 0 0;
+  color: #4c595f;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Contact */
+
+.contactArea {
+  padding: clamp(34px, 5vw, 58px) 16px 0;
 }
 
 .contactButton {
   display: flex;
-  width: min(650px, 90%);
-  min-height: 58px;
-  grid-column: 1 / -1;
+  width: min(650px, 100%);
+  min-height: 62px;
   align-items: center;
   justify-content: center;
   gap: 12px;
   margin: 0 auto;
-  padding: 12px 28px;
-  border: 0;
+  padding: 13px 30px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #ed722b, #e45212);
-  box-shadow: 0 6px 14px rgba(196, 64, 11, 0.2);
+  background: linear-gradient(90deg, #ed722b, #d94d10);
+  box-shadow: 0 8px 18px rgba(196, 64, 11, 0.22);
   color: #fff;
-  cursor: pointer;
   font-size: clamp(14px, 1.3vw, 19px);
   font-weight: 700;
   letter-spacing: 0.04em;
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
 }
 
 .contactButton span {
@@ -234,32 +565,42 @@
 
 .contactButton:hover {
   background: linear-gradient(90deg, #df601b, #c9430e);
-  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(196, 64, 11, 0.28);
+  transform: translateY(-2px);
+}
+
+.contactButton:focus-visible {
+  outline: 3px solid rgba(223, 96, 36, 0.3);
+  outline-offset: 4px;
 }
 
 /* Tablet */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .supportGrid {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .supportCard h3 {
-    font-size: 15px;
+  .supportCard:nth-last-child(-n + 2) {
+    grid-column: span 1;
   }
 
-  .bottomArea {
+  .profilePanel {
     grid-template-columns: 1fr;
   }
 
-  .contactButton {
-    grid-column: auto;
+  .flowChart {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .flowStep:nth-child(3)::after {
+    display: none;
   }
 }
 
 /* Mobile */
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
   .hero {
     display: flex;
     min-height: 0;
@@ -268,10 +609,10 @@
 
   .heroImage {
     position: relative;
-    height: 58vw;
-    min-height: 210px;
-    max-height: 300px;
-    background-position: 70% center;
+    height: 62vw;
+    min-height: 225px;
+    max-height: 325px;
+    background-position: 69% center;
   }
 
   .heroImage::after {
@@ -280,15 +621,15 @@
 
   .heroCopy {
     width: 100%;
-    padding: 25px 18px 30px;
+    padding: 27px 18px 33px;
   }
 
   .heroCopy h1 {
-    font-size: clamp(22px, 6.7vw, 31px);
+    font-size: clamp(22px, 6.6vw, 30px);
   }
 
   .heroCopy p {
-    margin-top: 14px;
+    margin-top: 15px;
     font-size: 12px;
   }
 
@@ -296,11 +637,29 @@
     display: none;
   }
 
-  .section {
-    padding: 26px 12px;
+  .supportSection {
+    padding: 34px 12px;
+  }
+
+  .contentArea {
+    padding: 0 10px 48px;
+  }
+
+  .panelSection {
+    margin-top: 14px;
+    padding: 25px 14px;
+    border-radius: 13px;
   }
 
   .sectionTitle {
+    gap: 10px;
+  }
+
+  .sectionTitle span {
+    width: 20px;
+  }
+
+  .sectionTitle h2 {
     font-size: clamp(21px, 6vw, 27px);
   }
 
@@ -310,7 +669,7 @@
   }
 
   .supportCard {
-    min-height: 135px;
+    min-height: 140px;
     padding: 15px 8px;
   }
 
@@ -318,27 +677,99 @@
     grid-column: 1 / -1;
   }
 
-  .bottomArea {
-    width: calc(100% - 20px);
-    padding: 12px;
-  }
-
   .benefits {
     grid-template-columns: 1fr;
   }
 
-  .benefits img {
-    min-height: 190px;
+  .benefitImage {
+    min-height: 210px;
+    max-height: 260px;
     order: -1;
   }
 
-  .benefitText,
-  .consultations {
+  .benefitText {
     padding: 20px;
   }
 
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceCard,
+  .serviceCard:last-child {
+    grid-column: auto;
+  }
+
+  .profileSummary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .profileVisual {
+    width: 112px;
+    height: 126px;
+    align-self: center;
+  }
+
+  .flowChart {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .flowStep {
+    min-height: 112px;
+  }
+
+  .flowStep:not(:last-child)::after,
+  .flowStep:nth-child(3)::after {
+    display: block;
+    top: auto;
+    right: 50%;
+    bottom: -25px;
+    transform: translateX(50%) rotate(90deg);
+  }
+
+  .question,
+  .answer {
+    grid-template-columns: 34px 1fr;
+    padding: 15px 13px;
+  }
+
+  .question span,
+  .answer span {
+    width: 29px;
+    height: 29px;
+  }
+
   .contactButton {
-    width: 100%;
-    padding-inline: 14px;
+    padding-inline: 18px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 390px) {
+  .sectionTitle span {
+    display: none;
+  }
+
+  .serviceCard {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .serviceIcon {
+    margin: 0 auto;
+  }
+
+  .profileDetails p,
+  .qualificationRow {
+    grid-template-columns: 70px 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .supportCard,
+  .contactButton {
+    transition: none;
   }
 }

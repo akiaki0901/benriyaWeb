@@ -5,8 +5,10 @@ import Footer from "./Footer";
 
 export default function NoneImageLayout({
   children,
+  footer = true,
 }:{
   children: React.ReactNode;
+  footer?:boolean
 }) {
   return (
     <>
@@ -17,7 +19,7 @@ export default function NoneImageLayout({
           {children}
         </main>
 
-        <Footer/>
+        {footer&&<Footer/>}
       </div>
 
       <style jsx>{`

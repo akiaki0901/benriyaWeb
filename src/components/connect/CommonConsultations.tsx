@@ -1,21 +1,30 @@
 import { consultations } from "./data";
 import styles from "./connect.module.css";
+import { SectionTitle } from "./SupportServices";
 
 export default function CommonConsultations() {
   return (
-    <section className={styles.consultations}>
-      <h2>よくあるご相談</h2>
+    <section className={styles.panelSection}>
+      <SectionTitle>よくあるご相談 Q&amp;A</SectionTitle>
 
-      <ul>
+      <div className={styles.consultationList}>
         {consultations.map((consultation) => (
-          <li key={consultation}>✓ {consultation}</li>
-        ))}
-      </ul>
+          <article
+            className={styles.consultationCard}
+            key={consultation.question}
+          >
+            <div className={styles.question}>
+              <span>Q</span>
+              <h3>{consultation.question}</h3>
+            </div>
 
-      <button type="button">
-        詳しく見る
-        <span>›</span>
-      </button>
+            <div className={styles.answer}>
+              <span>A</span>
+              <p>{consultation.answer}</p>
+            </div>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }
