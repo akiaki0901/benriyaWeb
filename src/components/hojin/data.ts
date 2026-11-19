@@ -15,7 +15,7 @@ export const cases: readonly CaseItem[] = [
     number: "01",
     title: "施設長・管理者の方へ",
     subTitle: "入退去・設備・緊急対応など施設運営をトータル支援",
-    image: "/sisetu-tyo.png",
+    image: "/sisetu-tyo.webp",
     tone: "navy",
     next: "/hojin-detail",
     items: [
@@ -30,7 +30,7 @@ export const cases: readonly CaseItem[] = [
     number: "02",
     title: "ケアマネジャーの方へ",
     subTitle: "利用者様・ご家族からの相談に安心して対応",
-    image: "/care-manager.png",
+    image: "/care-manager.webp",
     tone: "green",
     next: "/care-manager",
     items: [
@@ -45,7 +45,7 @@ export const cases: readonly CaseItem[] = [
     number: "03",
     title: "民生委員・自治体・士業の方へ",
     subTitle: "地域・相続・住まいに関する実際のお困りごとをお手伝い",
-    image: "/minsei-iin.png",
+    image: "/minsei-iin.webp",
     tone: "brown",
     items: [
       "独居高齢者の生活環境のお困りごと",
@@ -118,16 +118,16 @@ export const prices:{
       {
         title: "1台(背板付き)",
         price: "30000円 +税",
-        img: "/img-hojin/truck_1.jpg",
+        img: "/img-hojin/truck_1.webp",
       },
       {
         title: "半分(背板なし)",
         price: "15000円 +税",
-        img: "/img-hojin/truck_2.jpg",
+        img: "/img-hojin/truck_2.webp",
       },
       { title: "少量",
         price: "8000円 +税",
-        img: "/img-hojin/truck_3.jpg" },
+        img: "/img-hojin/truck_3.webp" },
     ],
     sub: "※冷蔵庫、洗濯機、テレビなどは別途リサイクル料金がかかります。",
   },

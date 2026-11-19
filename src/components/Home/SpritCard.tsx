@@ -127,9 +127,13 @@ function NextButton({
       .btn {
         background-color:${color};
         margin-bottom:5px;
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease
       }
 
-      .btn:hover {
+      .btn:hover{
+        transform:translateY(-1px);
         background-color:${hover_color};
       }
     `}</style>

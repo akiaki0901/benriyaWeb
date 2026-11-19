@@ -6,9 +6,9 @@ export const featuredServices = [
     title: "退去時の片付け・引っ越し",
     description: "残された荷物の整理から搬出・処分、引っ越しまで一括対応。",
     images: [
-      "/img-hojin-detail/declutter-before.png",
-      "/img-hojin-detail/declutter-working.png",
-      "/img-hojin-detail/declutter-after.png",
+      "/img-hojin-detail/declutter-before.webp",
+      "/img-hojin-detail/declutter-working.webp",
+      "/img-hojin-detail/declutter-after.webp",
     ],
     points: [
       "残置物・家財の分別・片付け",
@@ -22,9 +22,9 @@ export const featuredServices = [
     title: "居室クリーニング（壁紙張り替え）",
     description: "次の入居者様を気持ちよく迎えるための原状回復をサポート。",
     images: [
-      "/img-hojin-detail/restore-before.png",
-      "/img-hojin-detail/restore-working.png",
-      "/img-hojin-detail/restore-after.png",
+      "/img-hojin-detail/restore-before.webp",
+      "/img-hojin-detail/restore-working.webp",
+      "/img-hojin-detail/restore-after.webp",
     ],
     points: [
       "ハウスクリーニング（床・水回り・窓など）",

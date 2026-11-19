@@ -19,9 +19,9 @@ export default function KojinClient() {
       <SmallSupportGrid />
       <Reasons />
       <Concept />
-      <CaseStudies />
+
       <Process />
-      <Testimonials />
+
       <ContactCta />
     </main>
   );

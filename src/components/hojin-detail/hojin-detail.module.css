@@ -47,7 +47,7 @@
 .heroImage {
   position: absolute;
   inset: 0;
-  background: url("/img-hojin-detail/hero-consultation.png") 73% center / cover
+  background: url("/img-hojin-detail/hero-consultation.webp") 73% center / cover
     no-repeat;
 }
 
@@ -387,7 +387,7 @@
 
 .ctaPhoto {
   align-self: stretch;
-  background: url("/img-hojin-detail/cta-worker.png") center / cover no-repeat;
+  background: url("/img-hojin-detail/cta-worker.webp") center / cover no-repeat;
 }
 .ctaMessage {
   padding: 20px 30px;

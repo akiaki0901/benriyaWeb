@@ -18,7 +18,7 @@ export default function Benefits() {
 
         <img
           className={styles.benefitImage}
-          src="/img-connect/connect-team.png"
+          src="/img-connect/connect-team.webp"
           alt="相談しながら連携するスタッフ"
         />
       </div>

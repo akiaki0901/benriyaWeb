@@ -27,7 +27,7 @@ export default function HomeClient(){
         <div className="splitInner">
           <SpritCard
               next="/personal"
-              image="/sp_kojin2.png"
+              image="/sp_kojin2.webp"
               title="個人・ご家族の方"
               subTitle="暮らしや住まいのお困りごとをサポート"
               descrption="
@@ -38,7 +38,7 @@ export default function HomeClient(){
           />
           <SpritCard
               next="hojin"
-              image="/sp_hojin.png"
+              image="/sp_hojin.webp"
               title="法人・福祉関係者の方"
               subTitle="利用者様・ご家族への支援から、施設のお困りごとまで"
               descrption="
@@ -49,7 +49,7 @@ export default function HomeClient(){
           />
           <SpritCard
               next="connect"
-              image="/sp_connect.png"
+              image="/sp_connect.webp"
               title="居宅支援事業所コネクト"
               subTitle="介護保険・ケアプラン等のご相談"
               descrption="

@@ -161,7 +161,7 @@ export default function PersonalClient(){
           position: absolute;
           inset: 0;
 
-          background-image: url("/background/personal2.png");
+          background-image: url("/background/personal2.webp");
           background-size: cover;
           background-position: center top;
           background-repeat: no-repeat;

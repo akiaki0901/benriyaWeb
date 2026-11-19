@@ -9,7 +9,7 @@ export const metadata={
 export default function Home() {
   return (
     <Pagelayout
-      background="/background/home.png"
+      background="/background/home.webp"
     >
       <div style={{minHeight:"85vh"}}>
         <HojinDetailClient/>

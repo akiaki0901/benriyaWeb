@@ -92,7 +92,7 @@
 .heroPhoto {
   position: absolute;
   inset: 0;
-  background: url("/hojin-top-image.png") center/cover no-repeat;
+  background: url("/hojin-top-image.webp") center/cover no-repeat;
 }
 .heroPhoto:after {
   position: absolute;
@@ -293,9 +293,15 @@
   font-weight: 700;
   text-align: center;
   text-decoration: none;
+
+  transition: 
+    transform 0.2s ease;
 }
 .caseButton span {
   margin-left: 16px;
+}
+.caseButton:hover{
+  transform: translateY(-1px);
 }
 .serviceSection {
   position: relative;
@@ -336,7 +342,7 @@
 .serviceCard p {
   margin: 0;
   color: #526672;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.75;
 }
 .sectionNote {

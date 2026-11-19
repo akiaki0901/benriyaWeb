@@ -60,7 +60,7 @@
 .heroImage {
   position: absolute;
   inset: 0;
-  background: url("/img-kojin/hero-family.png") center / cover no-repeat;
+  background: url("/img-kojin/hero-family.webp") center / cover no-repeat;
 }
 
 .heroImage::after {
@@ -571,7 +571,7 @@
 
 .contactPhoto {
   align-self: stretch;
-  background: url("/img-kojin/service-care.png") 40% center / cover no-repeat;
+  background: url("/img-kojin/service-care.webp") 40% center / cover no-repeat;
 }
 
 .contactCta h2 {

@@ -13,28 +13,28 @@ export const metadata: Metadata = {
 
 const services = [
   {
-    title: "暮らしのサポート", tone: "orange", image: "/img-care-manager/daily-support.png",
+    title: "暮らしのサポート", tone: "orange", image: "/img-care-manager/daily-support.webp",
     alt: "日々の暮らしを支える生活支援のイメージ",
     lead: "介護保険では対応できない、日常生活のお困りごとをサポートします。",
     items: ["通院・買い物同行", "外出支援・付き添い", "電球交換・家具の組み立て", "家具の移動・転倒防止", "草刈り・庭のお手入れ", "お部屋の清掃・簡単な修繕"],
     detail: "ご本人の暮らし方やご家族のご希望を伺い、必要なお手伝いを一緒に整理します。単発のご相談から継続的なサポートまで、内容や頻度をご相談ください。",
   },
   {
-    title: "住まいの整理", tone: "green", image: "/img-care-manager/home-organizing.png",
+    title: "住まいの整理", tone: "green", image: "/img-care-manager/home-organizing.webp",
     alt: "室内の荷物を整理する作業スタッフ",
     lead: "ご自宅の片付けから、施設入居後の元住居の整理まで対応します。",
     items: ["家財整理・生前整理", "遺品整理", "不用品の整理・処分", "空き家管理（通風・簡易清掃など）", "退去後の清掃・原状回復など"],
     detail: "残すものやご家族に引き継ぐものを確認しながら、整理の進め方をご提案します。搬出・処分や専門的な作業は、内容に応じて専門業者と連携します。",
   },
   {
-    title: "施設等の引っ越し", tone: "blue", image: "/img-care-manager/facility-moving.png",
+    title: "施設等の引っ越し", tone: "blue", image: "/img-care-manager/facility-moving.webp",
     alt: "住み替えに伴う荷物の搬出作業のイメージ",
     lead: "施設入居や施設間の移動を、荷造りから設置までサポートします。",
     items: ["ご自宅から施設への引っ越し", "施設間の引っ越し", "荷造り・運搬・家具の設置", "必要に応じた一時保管", "退去時の片付け・清掃など"],
     detail: "入居・退去の日程や搬入先の条件を伺い、荷物の整理から新しいお部屋の準備まで調整します。一時保管などの対応可否は、荷物の量や期間を確認してご案内します。",
   },
   {
-    title: "専門家・地域事業者との連携", tone: "rose", image: "/img-care-manager/community-partnership.png",
+    title: "専門家・地域事業者との連携", tone: "rose", image: "/img-care-manager/community-partnership.webp",
     alt: "関係者と相談内容を確認する打ち合わせのイメージ",
     lead: "自社で対応できない専門的なお困りごとも、専門家・事業者と連携します。",
     items: ["後見人等の紹介についてのご相談", "各種行政手続きのサポート", "専門工事の手配（設備修繕など）", "老人ホームや紹介センターとの連携など"],
@@ -81,7 +81,7 @@ export default function CareManagerPage() {
       </nav>
       <section className={styles.hero}>
         <div className={styles.heroPhoto}>
-          <Image unoptimized src="/img-care-manager/hero-consultation.png" alt="利用者様の相談に耳を傾けるケアマネジャーのイメージ" fill sizes="(max-width: 700px) 100vw, 65vw" priority />
+          <Image unoptimized src="/img-care-manager/hero-consultation.webp" alt="利用者様の相談に耳を傾けるケアマネジャーのイメージ" fill sizes="(max-width: 700px) 100vw, 65vw" priority />
         </div>
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>ケアマネジャーの方へ</p>
@@ -130,7 +130,7 @@ export default function CareManagerPage() {
       </section>
 
       <section className={styles.contact} aria-labelledby="contact-heading">
-        <div className={styles.contactPhoto}><Image unoptimized src="/img-care-manager/hero-consultation.png" alt="" fill sizes="(max-width: 900px) 100vw, 25vw" /></div>
+        <div className={styles.contactPhoto}><Image unoptimized src="/img-care-manager/hero-consultation.webp" alt="" fill sizes="(max-width: 900px) 100vw, 25vw" /></div>
         <div className={styles.contactCopy}>
           <p className={styles.contactKicker}>ケアマネジャーの皆さまと一緒に。</p>
           <h2 id="contact-heading">困ったら、まずプロジェクトホープ。</h2>

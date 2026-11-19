@@ -1,0 +1,306 @@
+[
+  {
+    "source": "background/home.png",
+    "output": "background/home.webp",
+    "width": 1916,
+    "height": 821,
+    "originalBytes": 1445225,
+    "bytes": 63668
+  },
+  {
+    "source": "background/personal2.png",
+    "output": "background/personal2.webp",
+    "width": 1916,
+    "height": 564,
+    "originalBytes": 1478502,
+    "bytes": 87022
+  },
+  {
+    "source": "hojin-top-image.png",
+    "output": "hojin-top-image.webp",
+    "width": 2172,
+    "height": 724,
+    "originalBytes": 1643081,
+    "bytes": 81446
+  },
+  {
+    "source": "img-kojin/hero-family.png",
+    "output": "img-kojin/hero-family.webp",
+    "width": 2172,
+    "height": 724,
+    "originalBytes": 1859751,
+    "bytes": 122168
+  },
+  {
+    "source": "img-connect/connect-hero.png",
+    "output": "img-connect/connect-hero.webp",
+    "width": 2164,
+    "height": 727,
+    "originalBytes": 1596230,
+    "bytes": 73364
+  },
+  {
+    "source": "img-care-manager/hero-consultation.png",
+    "output": "img-care-manager/hero-consultation.webp",
+    "width": 1536,
+    "height": 1024,
+    "originalBytes": 1894429,
+    "bytes": 103108
+  },
+  {
+    "source": "img-hojin-detail/hero-consultation.png",
+    "output": "img-hojin-detail/hero-consultation.webp",
+    "width": 1536,
+    "height": 1024,
+    "originalBytes": 2025682,
+    "bytes": 129206
+  },
+  {
+    "source": "img-kojin/service-care.png",
+    "output": "img-kojin/service-care.webp",
+    "width": 1536,
+    "height": 1024,
+    "originalBytes": 2155447,
+    "bytes": 144272
+  },
+  {
+    "source": "sp_kojin2.png",
+    "output": "sp_kojin2.webp",
+    "width": 800,
+    "height": 601,
+    "originalBytes": 2056365,
+    "bytes": 71566
+  },
+  {
+    "source": "sp_hojin.png",
+    "output": "sp_hojin.webp",
+    "width": 800,
+    "height": 600,
+    "originalBytes": 1831008,
+    "bytes": 46012
+  },
+  {
+    "source": "sp_connect.png",
+    "output": "sp_connect.webp",
+    "width": 800,
+    "height": 600,
+    "originalBytes": 1856489,
+    "bytes": 37146
+  },
+  {
+    "source": "img-kojin/service-declutter.png",
+    "output": "img-kojin/service-declutter.webp",
+    "width": 800,
+    "height": 533,
+    "originalBytes": 1939724,
+    "bytes": 45838
+  },
+  {
+    "source": "img-kojin/service-moving.png",
+    "output": "img-kojin/service-moving.webp",
+    "width": 800,
+    "height": 533,
+    "originalBytes": 2407720,
+    "bytes": 81792
+  },
+  {
+    "source": "img-kojin/service-safety.png",
+    "output": "img-kojin/service-safety.webp",
+    "width": 800,
+    "height": 533,
+    "originalBytes": 1917795,
+    "bytes": 33766
+  },
+  {
+    "source": "img-kojin/service-cleaning.png",
+    "output": "img-kojin/service-cleaning.webp",
+    "width": 800,
+    "height": 533,
+    "originalBytes": 1925803,
+    "bytes": 40768
+  },
+  {
+    "source": "img-kojin/service-vacant-house.png",
+    "output": "img-kojin/service-vacant-house.webp",
+    "width": 800,
+    "height": 533,
+    "originalBytes": 3473867,
+    "bytes": 142042
+  },
+  {
+    "source": "img-care-manager/daily-support.png",
+    "output": "img-care-manager/daily-support.webp",
+    "width": 1200,
+    "height": 800,
+    "originalBytes": 2442936,
+    "bytes": 132484
+  },
+  {
+    "source": "img-care-manager/home-organizing.png",
+    "output": "img-care-manager/home-organizing.webp",
+    "width": 1200,
+    "height": 800,
+    "originalBytes": 1980253,
+    "bytes": 76354
+  },
+  {
+    "source": "img-care-manager/facility-moving.png",
+    "output": "img-care-manager/facility-moving.webp",
+    "width": 1200,
+    "height": 800,
+    "originalBytes": 1944708,
+    "bytes": 80354
+  },
+  {
+    "source": "img-care-manager/community-partnership.png",
+    "output": "img-care-manager/community-partnership.webp",
+    "width": 1200,
+    "height": 800,
+    "originalBytes": 2116950,
+    "bytes": 85678
+  },
+  {
+    "source": "img-connect/connect-team.png",
+    "output": "img-connect/connect-team.webp",
+    "width": 1200,
+    "height": 800,
+    "originalBytes": 2025682,
+    "bytes": 80440
+  },
+  {
+    "source": "img-hojin-detail/cta-worker.png",
+    "output": "img-hojin-detail/cta-worker.webp",
+    "width": 1200,
+    "height": 800,
+    "originalBytes": 2407720,
+    "bytes": 139614
+  },
+  {
+    "source": "sisetu-tyo.png",
+    "output": "sisetu-tyo.webp",
+    "width": 1200,
+    "height": 400,
+    "originalBytes": 1911443,
+    "bytes": 54768
+  },
+  {
+    "source": "care-manager.png",
+    "output": "care-manager.webp",
+    "width": 1200,
+    "height": 400,
+    "originalBytes": 1679507,
+    "bytes": 37012
+  },
+  {
+    "source": "minsei-iin.png",
+    "output": "minsei-iin.webp",
+    "width": 1200,
+    "height": 400,
+    "originalBytes": 2097349,
+    "bytes": 53714
+  },
+  {
+    "source": "img-hojin-detail/declutter-before.png",
+    "output": "img-hojin-detail/declutter-before.webp",
+    "width": 640,
+    "height": 480,
+    "originalBytes": 2107631,
+    "bytes": 45660
+  },
+  {
+    "source": "img-hojin-detail/declutter-working.png",
+    "output": "img-hojin-detail/declutter-working.webp",
+    "width": 640,
+    "height": 427,
+    "originalBytes": 1919379,
+    "bytes": 30722
+  },
+  {
+    "source": "img-hojin-detail/declutter-after.png",
+    "output": "img-hojin-detail/declutter-after.webp",
+    "width": 640,
+    "height": 427,
+    "originalBytes": 1858712,
+    "bytes": 14846
+  },
+  {
+    "source": "img-hojin-detail/restore-before.png",
+    "output": "img-hojin-detail/restore-before.webp",
+    "width": 640,
+    "height": 427,
+    "originalBytes": 2213734,
+    "bytes": 17812
+  },
+  {
+    "source": "img-hojin-detail/restore-working.png",
+    "output": "img-hojin-detail/restore-working.webp",
+    "width": 640,
+    "height": 427,
+    "originalBytes": 2295456,
+    "bytes": 25354
+  },
+  {
+    "source": "img-hojin-detail/restore-after.png",
+    "output": "img-hojin-detail/restore-after.webp",
+    "width": 640,
+    "height": 427,
+    "originalBytes": 1822081,
+    "bytes": 12486
+  },
+  {
+    "source": "hikkoshi.png",
+    "output": "hikkoshi.webp",
+    "width": 360,
+    "height": 360,
+    "originalBytes": 173729,
+    "bytes": 7662
+  },
+  {
+    "source": "haikan.png",
+    "output": "haikan.webp",
+    "width": 360,
+    "height": 360,
+    "originalBytes": 215947,
+    "bytes": 19656
+  },
+  {
+    "source": "kusakari.png",
+    "output": "kusakari.webp",
+    "width": 360,
+    "height": 357,
+    "originalBytes": 301370,
+    "bytes": 43848
+  },
+  {
+    "source": "img-hojin/truck_1.jpg",
+    "output": "img-hojin/truck_1.webp",
+    "width": 360,
+    "height": 640,
+    "originalBytes": 262474,
+    "bytes": 54594
+  },
+  {
+    "source": "img-hojin/truck_2.jpg",
+    "output": "img-hojin/truck_2.webp",
+    "width": 360,
+    "height": 640,
+    "originalBytes": 213616,
+    "bytes": 43272
+  },
+  {
+    "source": "img-hojin/truck_3.jpg",
+    "output": "img-hojin/truck_3.webp",
+    "width": 252,
+    "height": 448,
+    "originalBytes": 19394,
+    "bytes": 21050
+  },
+  {
+    "source": "img-kojin/service-care.png",
+    "output": "img-kojin/service-care-card.webp",
+    "width": 800,
+    "height": 533,
+    "originalBytes": 2155447,
+    "bytes": 50724
+  }
+]

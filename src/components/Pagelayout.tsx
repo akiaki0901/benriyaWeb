@@ -40,7 +40,12 @@ export default function Pagelayout({
 
   return (
     <>
-      <div className="page">
+      <div 
+        className="page"
+        style={{
+          backgroundImage: background ? `url("${background}")` : undefined,
+        }}
+      >
         <Header />
 
         <main className="main">
@@ -60,7 +65,10 @@ export default function Pagelayout({
 
           overflow-x: hidden;
 
-          background: white;
+          background-color: white;
+          background-size: cover;
+          background-position: center top;
+          background-repeat: no-repeat;
         }
 
         .main {

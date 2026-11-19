@@ -32,7 +32,7 @@
 .heroImage {
   position: absolute;
   inset: 0;
-  background: url("/img-connect/connect-hero.png") 66% center / cover no-repeat;
+  background: url("/img-connect/connect-hero.webp") 66% center / cover no-repeat;
 }
 
 .heroImage::after {

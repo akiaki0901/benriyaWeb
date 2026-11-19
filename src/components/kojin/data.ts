@@ -3,42 +3,42 @@ export const services = [
     icon: "home",
     title: "お家の片づけ",
     accent: "green",
-    image: "/img-kojin/service-declutter.png",
+    image: "/img-kojin/service-declutter.webp",
     text: "ご自宅やご家族のお片づけ、家財整理・遺品整理までお任せください。",
   },
   {
     icon: "truck",
     title: "引越し・住み替え",
     accent: "blue",
-    image: "/img-kojin/service-moving.png",
+    image: "/img-kojin/service-moving.webp",
     text: "一般のお引越しから、施設への入居・住み替えまでサポートします。",
   },
   {
     icon: "heart",
     title: "地震対策",
     accent: "orange",
-    image: "/img-kojin/service-safety.png",
+    image: "/img-kojin/service-safety.webp",
     text: "家具の転倒防止や耐震補強など、ご家庭の地震対策をお手伝いします。",
   },
   {
     icon: "clean",
     title: "お家のクリーニング",
     accent: "green",
-    image: "/img-kojin/service-cleaning.png",
+    image: "/img-kojin/service-cleaning.webp",
     text: "水回りからお部屋全体まで、プロの清掃で快適な空間をきれいに整えます。",
   },
   {
     icon: "vacant",
     title: "空き家管理",
     accent: "blue",
-    image: "/img-kojin/service-vacant-house.png",
+    image: "/img-kojin/service-vacant-house.webp",
     text: "草刈り・清掃・簡易点検・見回りなど、大切な空き家を管理します。",
   },
   {
     icon: "people",
     title: "暮らしのお手伝い",
     accent: "orange",
-    image: "/img-kojin/service-care.png",
+    image: "/img-kojin/service-care-card.webp",
     text: "通院同行、買い物、外出の付き添いなど、日々の生活をサポートします。",
   },
 ] as const;
@@ -64,7 +64,7 @@ export const cases = [
   {
     number: "01",
     title: "施設入居に伴う\n実家の片づけ",
-    image: "/img-kojin/service-declutter.png",
+    image: "/img-kojin/service-declutter.webp",
     points: [
       "家財整理・不用品処分",
       "引越し・運搬あり",
@@ -75,7 +75,7 @@ export const cases = [
   {
     number: "02",
     title: "遠方に住むご家族からの\nご相談",
-    image: "/img-kojin/service-vacant-house.png",
+    image: "/img-kojin/service-vacant-house.webp",
     points: [
       "現地確認・打ち合わせ",
       "家財整理・クリーニング",
@@ -86,7 +86,7 @@ export const cases = [
   {
     number: "03",
     title: "日常生活の\nお困りごと",
-    image: "/img-kojin/service-care.png",
+    image: "/img-kojin/service-care-card.webp",
     points: ["通院同行", "買い物サポート", "お部屋の掃除・整理"],
     text: "介護保険では対応できない「ちょっとした困りごと」をサポート。暮らしがぐっと楽になったと喜ばれました。",
   },

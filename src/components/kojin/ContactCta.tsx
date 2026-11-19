@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Icon from "./Icon";
 import styles from "./kojin.module.css";
 
@@ -21,14 +22,16 @@ export default function ContactCta() {
           </div>
         </div>
 
-        <button className={styles.lineButton} type="button">
+        {/*<button className={styles.lineButton} type="button">
           LINEで相談する
-        </button>
+        </button>*/}
 
-        <button className={styles.mailButton} type="button">
-          <Icon name="mail" size={20} />
+        <Link href="/reservation">
+          <button className={styles.mailButton}>
+            <Icon name="mail" size={20} />
           お問い合わせフォーム
-        </button>
+          </button>
+        </Link>
       </div>
     </section>
   );

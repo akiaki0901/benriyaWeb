@@ -19,17 +19,17 @@ export default function SwipCard(){
     const articles:article[] = [
         {
             title: "引っ越しの手伝い",
-            src: "/hikkoshi.png",
+            src: "/hikkoshi.webp",
             children: "荷物を運びトラックに乗せ新居まで運びました"
         },
         {
             title: "配管の詰まりの修理",
-            src: "/haikan.png",
+            src: "/haikan.webp",
             children: "異臭を放つ厄介な配管つまりを直しました。"
         },
         {
             title: "草刈り",
-            src: "/kusakari.png",
+            src: "/kusakari.webp",
             children: "5年程手が付けられていなかった敷地の草抜きをしました。"
         }
 
