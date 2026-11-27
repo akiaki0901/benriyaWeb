@@ -17,6 +17,7 @@
 
 .inner {
   display: flex;
+  box-sizing: border-box;
   width: min(100%, 1600px);
   min-height: var(--header-height);
   align-items: center;
@@ -112,37 +113,49 @@
   transform: scaleX(1);
 }
 
-.desktopPhone {
+.phoneNumbers {
   display: flex;
   flex: 0 0 auto;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
+  gap: 2px;
   color: #0b315d;
+  margin-left: auto;
 }
 
-.desktopPhone > div {
+.phoneRow {
   display: flex;
   align-items: center;
-  gap: 6px;
-}
-
-.desktopPhone a {
-  color: inherit;
-  font-size: clamp(17px, 1.35vw, 23px);
-  font-weight: 700;
-  text-decoration: none;
+  gap: 5px;
   white-space: nowrap;
 }
 
-.desktopPhone small {
-  margin-top: 2px;
-  font-size: 8px;
+.phoneLabel {
+  font-size: 10px;
+}
+
+.phoneRow a,
+.phoneValue {
+  color: inherit;
+  font-size: clamp(15px, 1.25vw, 20px);
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.3;
+}
+
+.phoneRow a:hover {
+  text-decoration: underline;
+}
+
+.phoneNumbers small {
+  font-size: 9px;
+  text-align: center;
   white-space: nowrap;
 }
 
 .contactButton {
   display: flex;
+  box-sizing: border-box;
   min-width: 128px;
   flex: 0 0 auto;
   flex-direction: column;
@@ -165,8 +178,7 @@
   background: var(--contact-hover-color);
   transform: translateY(-1px);
 }
-.menuButton,
-.mobilePhone {
+.menuButton {
   display: none;
 }
 
@@ -184,12 +196,12 @@
   .contactButton {
     min-width: 110px;
   }
-  .desktopPhone {
-    display: none;
+  .navigation {
+    gap: 10px;
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1150px) {
   .header {
     --header-height: 68px;
   }
@@ -267,24 +279,30 @@
     font-size: 13px;
   }
 
-  .mobilePhone {
-    position: absolute;
-    top: 19px;
-    right: 74px;
-    display: flex;
+  .phoneNumbers {
+    margin-left: 0;
     align-items: center;
-    gap: 5px;
-    color: #0b315d;
+    gap: 8px;
+    padding: 8px 0;
   }
-
-  .mobilePhone a {
-    color: inherit;
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
+  .phoneRow {
+    display: grid;
+    grid-template-columns: 20px 48px 1fr;
+    gap: 8px;
   }
-  .mobilePhone small {
-    display: none;
+  .phoneRow a,
+  .phoneValue {
+    font-size: 22px;
+  }
+  .phoneLabel {
+    font-size: 11px;
+  }
+  .phoneNumbers small {
+    font-size: 11px;
+  }
+  .navigation {
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
   }
 }
 
@@ -306,7 +324,5 @@
     font-size: 8px;
     letter-spacing: 0.09em;
   }
-  .mobilePhone {
-    display: none;
-  }
+
 }

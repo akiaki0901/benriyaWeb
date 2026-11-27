@@ -1,11 +1,19 @@
 
 import NoneImageLayout from "@/components/NoneImageLayout";
 import ConnectClient from "@/components/connect";
-export const metadata={
-  title: "個人・ご家族の方ページ",
-  description: "個人・家族のお客様へ提供できるサービスを紹介。"
-}
 
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "居宅支援事業所コネクト",
+
+  description:
+    "ケアプラン作成・介護保険の手続き・ 関係機関との連携をサポートします。",
+
+  alternates: {
+    canonical: "/connect",
+  },
+};
 export default function Home() {
   return (
     <NoneImageLayout>

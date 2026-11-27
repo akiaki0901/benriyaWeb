@@ -10,53 +10,6 @@ export type CaseItem = {
   items: readonly string[];
 };
 
-export const cases: readonly CaseItem[] = [
-  {
-    number: "01",
-    title: "施設長・管理者の方へ",
-    subTitle: "入退去・設備・緊急対応など施設運営をトータル支援",
-    image: "/sisetu-tyo.webp",
-    tone: "navy",
-    next: "/hojin-detail",
-    items: [
-      "急な退去で部屋を空けたい",
-      "残置物の片付け・原状回復",
-      "設備の修繕・清掃・メンテナンス",
-      "ゴミ屋敷状態の片付け・緊急対応",
-      "イベント・人手不足のサポート",
-    ],
-  },
-  {
-    number: "02",
-    title: "ケアマネジャーの方へ",
-    subTitle: "利用者様・ご家族からの相談に安心して対応",
-    image: "/care-manager.webp",
-    tone: "green",
-    next: "/care-manager",
-    items: [
-      "施設入居に伴う家財整理・引越し",
-      "空き家の管理・片付け",
-      "保険外サービス（付き添い・同行など）",
-      "家族への現状説明・各種サポート",
-      "相談先に困った時のパートナーとして",
-    ],
-  },
-  {
-    number: "03",
-    title: "民生委員・自治体・士業の方へ",
-    subTitle: "地域・相続・住まいに関する実際のお困りごとをお手伝い",
-    image: "/minsei-iin.webp",
-    tone: "brown",
-    items: [
-      "独居高齢者の生活環境のお困りごと",
-      "相続に伴う家財整理・遺品整理",
-      "空き家の片付け・管理",
-      "行政からの依頼・地域事業のサポート",
-      "士業の案件に関する現場対応のサポート",
-    ],
-  },
-];
-
 export const services: ReadonlyArray<{
   icon: IconName;
   title: string;
@@ -104,10 +57,10 @@ export const prices:{
       {
         title: "一部屋",
         price:
-          "30000円～ +税(エアコン分解洗浄も込み)(特殊清掃や、強い汚れは別途料金お見積り)",
+          "30,000円～ +税(エアコン分解洗浄も込み)(特殊清掃や、強い汚れは別途料金お見積り)",
       },
-      { title: "普通エアコン洗浄", price: "10000円 +税" },
-      { title: "業務用エアコン洗浄", price: "23000円 +税" },
+      { title: "普通エアコン洗浄", price: "10,000円 +税" },
+      { title: "業務用エアコン洗浄", price: "23,000円 +税" },
       { title: "施設内クリーニング", price: "要見積もり" },
     ],
     sub: "「 現地確認のうえ個別にお見積りいたします 」",
@@ -117,16 +70,16 @@ export const prices:{
     prices: [
       {
         title: "1台(背板付き)",
-        price: "30000円 +税",
+        price: "30,000円 +税",
         img: "/img-hojin/truck_1.webp",
       },
       {
         title: "半分(背板なし)",
-        price: "15000円 +税",
+        price: "15,00円 +税",
         img: "/img-hojin/truck_2.webp",
       },
       { title: "少量",
-        price: "8000円 +税",
+        price: "8,000円 +税",
         img: "/img-hojin/truck_3.webp" },
     ],
     sub: "※冷蔵庫、洗濯機、テレビなどは別途リサイクル料金がかかります。",
@@ -136,18 +89,64 @@ export const prices:{
     prices: [
       {
         title: "少量のお引越し(ダンボール数箱/衣類/日用品など)",
-        price: "15000円～ +税 ",
+        price: "15,000円～ +税 ",
       },
       {
         title: "基本プラン(軽トラック1台分/作業員2名)",
-        price: "30000円～ +税",
+        price: "30,000円～ +税",
       },
       {
         title: "荷物が多いお引越し(軽トラック2台分/作業員2名)",
-        price: "45000円～ +税 ",
+        price: "45,000円～ +税 ",
       },
     ],
     sub: "※高速道路料金/有料駐車場等は別途料金。※お引越しの作業は必ず見積書を発行いたします。",
+  },
+  {
+    title: "介護保険外サービス",
+    prices: [
+      {
+        title: "1時間(1人)3000円+交通費(1台)2000円+税",
+        price: "15,000円～ +税 ",
+      },
+    ],
+    sub: "※高速道路料金/有料駐車場等は別途料金。※処分等にかかるお金も別途でいただきます。",
+  },
+  {
+    title: "お家の片付け",
+    prices: [
+      {
+        title: "1DK",
+        price: "50,000円～ +税 ",
+      },
+      {
+        title: "1LDK",
+        price: "70,000円～ +税 ",
+      },
+      {
+        title: "2LDK",
+        price: "120,000円～ +税 ",
+      },
+      {
+        title: "3LDK",
+        price: "170,000円～ +税 ",
+      },
+      {
+        title: "一軒家",
+        price: "200,000円～ +税 ",
+      },
+      
+      
+    ],
+  },
+  {
+    title: "その他",
+    prices: [
+      {
+        title: "専門業者とお見積りをし、価格をご提示いたします。",
+        price: "",
+      },
+    ],
   },
 ] as const;
 

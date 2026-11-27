@@ -13,7 +13,10 @@ export type IconName =
   | "building"
   | "mail"
   | "clock"
-  | "vacant";
+  | "vacant"
+  | "network"
+  | "wrench"
+  | "good";
 
 const paths: Record<IconName, React.ReactNode> = {
   phone: (
@@ -109,6 +112,27 @@ const paths: Record<IconName, React.ReactNode> = {
       <path d="M12 6v6l4 2" />
     </>
   ),
+  network: (
+    <>
+      <path d="M17.006 19.241a8 8 0 0 1-10.011 0"/>
+      <path d="M19.919 14.143a8 8 0 0 0-4.971-8.583"/>
+      <path d="M4.081 14.143A8 8 0 0 1 9.052 5.56"/>
+      <circle cx="12" cy="5.001" r="3"/>
+      <circle cx="19" cy="17" r="3"/>
+      <circle cx="5" cy="17" r="3"/>
+    </>
+  ),
+  wrench:(
+    <>
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/>
+    </>
+  ),
+  good:(
+    <>
+      <path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/>
+      <path d="M7 10v12"/>
+    </>
+  )
 };
 
 export default function Icon({

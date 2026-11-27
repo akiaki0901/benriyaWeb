@@ -19,7 +19,7 @@ export default function ContactCTA() {
       <div className={styles.ctaContact}>
         <div className={styles.ctaTel}>
           <Icon name="phone" size={31} />
-          <strong>0120-123-456</strong>
+          <strong>072-766-3998</strong>
         </div>
         <small>受付時間 9:00〜18:00（年中無休）</small>
         <Link href="/reservation">

@@ -1,8 +1,86 @@
-.title{
-    font-size: 24px;
+.section {
+  box-sizing: border-box;
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 32px clamp(16px, 4vw, 40px) 48px;
+  color: #222;
 }
 
-.value{
- font-size: 20px;
- padding-bottom: 3px;
+.title {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #0b326f;
+  color: #0b326f;
+  font-size: clamp(24px, 4vw, 32px);
+}
+
+.profile {
+  margin: 0;
+  border-top: 1px solid #dce2e9;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(140px, 24%) minmax(0, 1fr);
+  border-bottom: 1px solid #dce2e9;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.row dt {
+  padding: 16px;
+  background: #f1f5fa;
+  color: #0b326f;
+  font-weight: 700;
+}
+
+.row dd {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 20px;
+  overflow-wrap: anywhere;
+}
+
+.row ul {
+  margin: 0;
+  padding-left: 1.25em;
+  list-style: disc;
+}
+
+.row li + li {
+  margin-top: 4px;
+}
+
+.row .contacts {
+  padding-left: 0;
+  list-style: none;
+}
+
+.row a {
+  color: #0b326f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.row a:focus-visible {
+  outline: 2px solid #0b326f;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding-top: 24px;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .row dt {
+    padding: 10px 14px;
+  }
+
+  .row dd {
+    padding: 14px;
+  }
 }

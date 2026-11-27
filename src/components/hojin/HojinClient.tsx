@@ -5,7 +5,8 @@ import About from "./About";
 import CanDo from "./CanDo";
 import ContactCTA from "./ContactCTA";
 import PriceRange from "./PriceRange";
-import Reasons from "./Reasons";
+import Reasons1 from "./Reasons1";
+import Reasons2 from "./Reasons2";
 import RequestFlow from "./RequestFlow";
 import TopContent from "./TopContent";
 import Zirei from "./Zirei";
@@ -29,9 +30,10 @@ export default function HojinClient() {
 
       <Zirei />
       <CanDo />
-      <PriceRange />
+      <Reasons1/>
       <About />
-      <Reasons />
+      <PriceRange />
+      <Reasons2 />
       <RequestFlow />
       <ContactCTA />
     </main>

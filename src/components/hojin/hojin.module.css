@@ -51,7 +51,7 @@
 .sectionTitle p {
   margin: 5px 0 0;
   color: #566a77;
-  font-size: 13px;
+  font-size: 15px;
 }
 .atlasIntro {
   position: relative;
@@ -161,7 +161,7 @@
 }
 .heroFeature small {
   color: #465b67;
-  font-size: 10px;
+  font-size: 14px;
 }
 .heroCircle {
   position: absolute;
@@ -174,7 +174,6 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border: 5px solid rgba(255, 255, 255, 0.8);
   border-radius: 50%;
   background: linear-gradient(145deg, var(--navy), #082b53);
   box-shadow: 0 8px 24px #001b3c35;
@@ -187,7 +186,7 @@
 }
 .heroCircle span,
 .heroCircle small {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
 }
 .heroBottom {
@@ -270,7 +269,7 @@
 .caseCard li {
   position: relative;
   padding-left: 20px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   line-height: 1.8;
 }
@@ -289,7 +288,7 @@
   background: var(--tone);
   color: #fff;
   cursor: pointer;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
@@ -342,12 +341,12 @@
 .serviceCard p {
   margin: 0;
   color: #526672;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.75;
 }
 .sectionNote {
   margin: 18px 0 0;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   text-align: center;
 }
@@ -395,7 +394,7 @@
 }
 .priceRow strong {
   color: var(--navy);
-  font-size: 13px;
+  font-size: 15px;
 }
 .priceRow span {
   font-size: 12px;
@@ -410,7 +409,7 @@
   margin: 0;
   padding: 10px 18px 16px;
   color: #667883;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.6;
 }
 .aboutSection {
@@ -457,13 +456,13 @@
 .diagramCenter strong {
   margin-top: 7px;
   color: var(--navy);
-  font-size: 13px;
+  font-size: 15px;
 }
 .diagramNode small,
 .diagramCenter small {
   margin-top: 4px;
   color: #526773;
-  font-size: 10px;
+  font-size: 14px;
 }
 .selfNode {
   background: #e9f3df;
@@ -528,7 +527,7 @@
 .reason p {
   margin: 0;
   color: #415561;
-  font-size: 10px;
+  font-size: 15px;
   line-height: 1.7;
   white-space: pre-line;
 }
@@ -564,13 +563,13 @@
 .flowHead h3 {
   margin: 0;
   color: var(--navy);
-  font-size: 13px;
+  font-size: 15px;
 }
 .flowStep p {
   margin: 9px 0 0;
   padding-left: 44px;
   color: #455966;
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.65;
   white-space: pre-line;
 }
@@ -593,7 +592,7 @@
 }
 .ctaPhoto {
   align-self: stretch;
-  background: url("/hojin-contact.png") center/cover no-repeat;
+  /*background: url("/hojin-contact.png") center/cover no-repeat;*/
 }
 .ctaMessage {
   padding: 20px 30px;
@@ -610,7 +609,7 @@
   flex-wrap: wrap;
   gap: 10px 20px;
   margin-top: 16px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
 }
 .ctaPoints span:before {
@@ -634,7 +633,7 @@
   white-space: nowrap;
 }
 .ctaContact small {
-  font-size: 9px;
+  font-size: 16px;
 }
 .ctaContact > a {
   display: flex;
@@ -805,7 +804,7 @@
     transform: rotate(90deg);
   }
   .flowStep p {
-    font-size: 11px;
+    font-size: 16px;
   }
   .cta {
     grid-template-columns: 1fr;

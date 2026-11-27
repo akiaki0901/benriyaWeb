@@ -1,9 +1,17 @@
 import NoneImageLayout from "@/components/NoneImageLayout";
 import { ReservationClient } from "@/components/reservation";
-export const metadata={
-  title: "個人・ご家族の方ページ",
-  description: "個人・家族のお客様へ提供できるサービスを紹介。"
-}
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "ご予約ページ",
+
+  description:
+    "プロジェクトホープに予約メールを送れます。",
+
+  alternates: {
+    canonical: "/reservation",
+  },
+};
 
 export default function Home() {
   return (

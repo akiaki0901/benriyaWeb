@@ -2,7 +2,7 @@ import Icon from "./Icon";
 import { reasons } from "./data";
 import styles from "./hojin.module.css";
 
-export default function Reasons() {
+export default function Reasons2() {
   return (
     <section className={styles.reasons}>
       {reasons.map((reason) => (

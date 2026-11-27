@@ -27,6 +27,8 @@ export type HeaderProps = {
   navItems?: HeaderNavItem[];
   logoSrc?: string | null;
   contactHref?: string;
+  mobilePhone?: string;
+  landlinePhone?: string;
 };
 
 const defaultNavItems: HeaderNavItem[] = [
@@ -46,6 +48,8 @@ export default function Header({
   navItems = defaultNavItems,
   logoSrc = "/Icons/Header.svg",
   contactHref = "/reservation",
+  mobilePhone = "090-9214-3898",
+  landlinePhone = "072-766-3998",
 }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -108,13 +112,9 @@ export default function Header({
             ))}
           </div>
 
-          <div
-            className={[styles.desktopPhone, fontMurecho.className].join(" ")}
-          >
-            <div>
-              <PhoneIcon />
-              <a href="tel:0120123456">0120-123-456</a>
-            </div>
+          <div className={[styles.phoneNumbers, fontMurecho.className].join(" ")}>
+            <PhoneNumber label="携帯電話" number={mobilePhone} mobile />
+            <PhoneNumber label="固定電話" number={landlinePhone} />
             <small>受付時間 9:00〜18:00（年中無休）</small>
           </div>
 
@@ -141,11 +141,6 @@ export default function Header({
         </button>
       </div>
 
-      <div className={[styles.mobilePhone, fontMurecho.className].join(" ")}>
-        <PhoneIcon />
-        <a href="tel:0120123456">0120-123-456</a>
-        <small>9:00〜18:00（年中無休）</small>
-      </div>
     </header>
   );
 }
@@ -182,7 +177,34 @@ function PhoneIcon() {
       strokeLinecap="round"
       strokeLinejoin="round"
     >
-      <path d="M6.6 2.8 9 7.5 6.9 9c1.5 3 3.9 5.4 6.9 6.9l1.5-2.1 4.7 2.4-.9 4.1c-.2.9-1 1.5-1.9 1.5C9 21.8 2.2 15 2.2 6.6c0-.9.6-1.7 1.5-1.9l2.9-.7Z" />
+      <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>
+    </svg>
+  );
+}
+
+function PhoneNumber({ label, number, mobile = false }: {
+  label: string;
+  number: string;
+  mobile?: boolean;
+}) {
+  const digits = number.replace(/[^0-9]/g, "");
+  return (
+    <div className={styles.phoneRow}>
+      {mobile ? <MobileIcon /> : <PhoneIcon />}
+      <span className={styles.phoneLabel}>{label}</span>
+      {/^0[0-9-]+$/.test(number) && (digits.length === 10 || digits.length === 11) ? (
+        <a href={`tel:${digits}`} aria-label={`${label} ${number}`}>{number}</a>
+      ) : <span className={styles.phoneValue}>{number}</span>}
+    </div>
+  );
+}
+
+function MobileIcon() {
+  return (
+    <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+      <rect x="6" y="2" width="12" height="20" rx="2" ry="2"/>
+      <path d="M12 18h.01"/>
     </svg>
   );
 }
