@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -30,6 +31,8 @@ export const metadata: Metadata = {
   },
 };
 
+const isProduction =
+  process.env.NODE_ENV === "production";
 
 export default function RootLayout({
   children,
@@ -41,6 +44,11 @@ export default function RootLayout({
       lang="ja"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      {
+        isProduction && 
+        <GoogleTagManager gtmId="GTM-WBPJFD47"/>
+      }
+      
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
