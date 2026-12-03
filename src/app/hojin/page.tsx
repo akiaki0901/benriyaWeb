@@ -1,7 +1,14 @@
-import HojinClient from "@/components/hojin/HojinClient";
+import HojinClient from "@/components/hojin";
 import Pagelayout from "@/components/Pagelayout";
 
 import { Metadata } from "next";
+
+import JsonLd from "@/components/JsonLd";
+
+import {
+  organizationSchema,
+  atlasServiceSchema,
+} from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "施設総合サービスアトラス",
@@ -18,12 +25,17 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <Pagelayout
-      background="/background/home.webp"
-    >
-      <div style={{minHeight:"85vh"}}>
-        <HojinClient/>
-      </div>
-    </Pagelayout>
+    <>
+      <JsonLd data={organizationSchema} />
+      <JsonLd data={atlasServiceSchema} />
+      
+      <Pagelayout
+        background="/background/home.webp"
+      >
+        <div style={{minHeight:"85vh"}}>
+          <HojinClient/>
+        </div>
+      </Pagelayout>
+    </>
   );
 }

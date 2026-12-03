@@ -48,7 +48,7 @@ export default function Header({
   navItems = defaultNavItems,
   logoSrc = "/Icons/Header.svg",
   contactHref = "/reservation",
-  mobilePhone = "090-9214-3898",
+  mobilePhone = "090-4483-6089",
   landlinePhone = "072-766-3998",
 }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

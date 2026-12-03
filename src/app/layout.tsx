@@ -48,7 +48,6 @@ export default function RootLayout({
         isProduction && 
         <GoogleTagManager gtmId="GTM-WBPJFD47"/>
       }
-      
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

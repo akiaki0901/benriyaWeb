@@ -1,5 +1,5 @@
 "use client";
-import SpritCard from "@/components/Home/SpritCard";
+import SpritCard from "@/components/home/SpritCard";
 import { Kaisei_Decol } from "next/font/google";
 import { Zen_Old_Mincho } from "next/font/google";
 

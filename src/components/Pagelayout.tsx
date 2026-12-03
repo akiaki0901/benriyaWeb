@@ -1,6 +1,6 @@
 "use client";
 
-import Header from "./Header/Header";
+import Header from "./header/Header";
 import Footer from "./Footer";
 
 import { useState, useEffect } from "react";

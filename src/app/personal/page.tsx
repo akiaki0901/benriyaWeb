@@ -1,8 +1,14 @@
 
 import NoneImageLayout from "@/components/NoneImageLayout";
-import KojinClient from "@/components/kojin";
-
+import KojinClient from "@/components/personal";
 import { Metadata } from "next";
+
+import JsonLd from "@/components/JsonLd";
+
+import {
+  organizationSchema,
+  personalServiceSchema,
+} from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "個人のお客様向けサービス",
@@ -15,11 +21,15 @@ export const metadata: Metadata = {
   },
 };
 
-
 export default function Home() {
   return (
-    <NoneImageLayout>
-      <KojinClient/>
-    </NoneImageLayout>
+    <>
+      <JsonLd data={organizationSchema} />
+      <JsonLd data={personalServiceSchema} />
+
+      <NoneImageLayout>
+        <KojinClient/>
+      </NoneImageLayout>
+    </>
   );
 }

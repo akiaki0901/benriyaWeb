@@ -50,7 +50,6 @@ export async function onRequestPost({
     // 必須項目の確認
     if (
       !body.name ||
-      !body.phone ||
       !body.email ||
       !body.requestContent
     ) {

@@ -633,7 +633,10 @@
 .mailButton {
   background: var(--orange);
 }
-
+.mailButton:hover {
+  background: #f08254;
+  transform: translateY(-1px);
+}
 /* Tablet */
 
 @media (max-width: 1100px) {
