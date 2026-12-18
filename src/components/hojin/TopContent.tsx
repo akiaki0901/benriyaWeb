@@ -22,11 +22,12 @@ export default function TopContent() {
 
       <div className={styles.heroContent}>
         <p className={styles.heroBrand}>施設総合サービス アトラス</p>
-        <h1>
+        <h1 className="sr-only">法人・福祉施設向けサポート｜施設総合サービス アトラス</h1>
+        <p className={styles.heroCatchphrase}>
           福祉の現場を、
           <br />
           もっとスムーズに。
-        </h1>
+        </p>
 
         <div className={styles.heroLead}>
           「誰に頼めばいいかわからない。」

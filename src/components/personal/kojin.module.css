@@ -1,4 +1,5 @@
 .page {
+  font-size: 17px;
   --navy: #0b315d;
   --green: #416f27;
   --blue: #1768a8;
@@ -87,11 +88,11 @@
   margin: 0 0 8px;
   color: #1f2930;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: clamp(18px, 1.8vw, 27px);
+  font-size: clamp(20px, 2.016vw, 29px);
   font-weight: 700;
 }
 
-.heroCopy h1 {
+.heroCatchphrase {
   margin: 0;
   color: #17272d;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
@@ -100,14 +101,14 @@
   letter-spacing: 0.04em;
 }
 
-.heroCopy h1 strong {
+.heroCatchphrase strong {
   color: var(--green);
   font-size: 1.15em;
 }
 
 .heroDescription {
   margin: 16px 0 0;
-  font-size: clamp(12px, 1.05vw, 16px);
+  font-size: clamp(14px, 1.176vw, 18px);
   font-weight: 700;
   line-height: 1.8;
 }
@@ -116,7 +117,7 @@
 
 .serviceGrid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 12px;
 }
 
@@ -140,7 +141,7 @@
   margin: 0;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
   font-size: clamp(13px, 1.15vw, 18px);
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .serviceCard img {
@@ -155,7 +156,7 @@
   flex: 1;
   margin: 12px 2px;
   color: #26333b;
-  font-size: clamp(10px, 0.8vw, 12px);
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.75;
 }
@@ -195,7 +196,7 @@
 
 .smallSupportGrid {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
   border-top: 1px solid var(--border);
   border-left: 1px solid var(--border);
 }
@@ -215,14 +216,14 @@
 
 .smallSupportCard span {
   color: #26343b;
-  font-size: clamp(9px, 0.78vw, 12px);
+  font-size: 14px;
   font-weight: 700;
 }
 
 .sectionNote {
   margin: 14px 0 0;
   color: #243239;
-  font-size: clamp(12px, 1vw, 16px);
+  font-size: clamp(14px, 1.12vw, 18px);
   font-weight: 700;
   text-align: center;
 }
@@ -253,6 +254,7 @@
 }
 
 .reasonBody {
+  min-width: 0;
   display: grid;
   grid-template-columns: 42% 1fr;
   gap: 12px;
@@ -268,7 +270,7 @@
 
 .reasonBody p {
   margin: 0;
-  font-size: clamp(9px, 0.72vw, 11px);
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.75;
 }
@@ -302,7 +304,7 @@
 
 .conceptMessage p {
   margin: 18px 0 0;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.85;
 }
@@ -334,7 +336,7 @@
 .conceptPanel ul {
   margin: 0;
   padding-left: 22px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.85;
 }
@@ -429,7 +431,7 @@
   margin: 4px 0;
   padding: 0;
   color: #244d27;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   line-height: 1.75;
   list-style: none;
@@ -438,7 +440,7 @@
 .caseCard > p {
   grid-column: 1 / -1;
   margin: 2px 0 0;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.7;
 }
@@ -457,7 +459,7 @@
 
 .processGrid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 18px;
 }
 
@@ -481,19 +483,20 @@
   border-radius: 50%;
   background: var(--green);
   color: #fff;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .processCard h3 {
   margin: 2px 0 8px;
-  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: 14px;
+font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 20px;
+  font-weight: 400;
 }
 
 .processCard p {
   margin: 0;
   color: #344149;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.6;
 }
@@ -543,14 +546,14 @@
 
 .voiceCard p {
   margin: 0;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.7;
 }
 
 .moreLink {
   margin-top: 14px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   text-align: right;
 }
@@ -608,7 +611,7 @@
 }
 
 .phone small {
-  font-size: 8px;
+  font-size: 14px;
   text-align: center;
 }
 
@@ -632,6 +635,9 @@
 
 .mailButton {
   background: var(--orange);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 .mailButton:hover {
   background: #f08254;
@@ -721,15 +727,15 @@
   }
 
   .heroLead {
-    font-size: 16px;
+    font-size: 18px;
   }
 
-  .heroCopy h1 {
+  .heroCatchphrase {
     font-size: clamp(22px, 6.5vw, 31px);
   }
 
   .heroDescription {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .heroDescription br {
@@ -757,7 +763,7 @@
 
   .serviceCard p {
     margin-top: 0;
-    font-size: 11px;
+    font-size: 14px;
   }
 
   .serviceCard button {
@@ -786,7 +792,7 @@
   }
 
   .reasonBody p {
-    font-size: 11px;
+    font-size: 14px;
   }
 
   .conceptPanel {

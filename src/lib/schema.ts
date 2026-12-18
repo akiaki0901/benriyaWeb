@@ -146,7 +146,7 @@ export function createServiceSchema({
 export const personalServiceSchema = createServiceSchema({
   id: "personal",
   name: "個人向けサービス",
-  path: "/kojin",
+  path: "/personal",
 
   description:
     "家財整理、生前整理、空き家管理など、住まいと暮らしのお困りごとに対応します。",

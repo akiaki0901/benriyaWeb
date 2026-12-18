@@ -22,9 +22,12 @@ export default function ContactCTA() {
           <strong>072-766-3998</strong>
         </div>
         <small>受付時間 9:00〜18:00（年中無休）</small>
-        <Link href="/reservation">
-          <Icon name="mail" size={21} />
-          お問い合わせはこちら
+        
+        <Link href="/reservation" >
+          <button className={styles.contactButton }>
+            <Icon name="mail" size={21} />
+            お問い合わせはこちら
+          </button>
         </Link>
       </div>
     </section>

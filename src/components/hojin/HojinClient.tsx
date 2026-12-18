@@ -25,7 +25,7 @@ export default function HojinClient() {
 
       <section className={styles.atlasIntro}>
         <span>施設総合サービス</span>
-        <h1>アトラス</h1>
+        <p>アトラス</p>
       </section>
 
       <Zirei />

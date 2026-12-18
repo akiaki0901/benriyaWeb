@@ -1,4 +1,5 @@
 .page {
+  font-size: 17px;
   --navy: #0b315d;
   --green: #416f27;
   --orange: #d86224;
@@ -28,7 +29,7 @@
 .eyebrow {
   margin: 0 0 12px !important;
   color: var(--green);
-  font-size: 12px !important;
+  font-size: 14px !important;
   font-weight: 700;
   letter-spacing: 0.18em;
 }
@@ -44,7 +45,7 @@
 .hero > p:last-child {
   margin: 20px 0 0;
   color: #526069;
-  font-size: clamp(14px, 1.6vw, 17px);
+  font-size: clamp(16px, 1.792vw, 19px);
   line-height: 1.9;
 }
 
@@ -89,7 +90,7 @@
 .sectionHeading p {
   margin: 9px 0 0;
   color: #68747a;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .sectionHeading strong {
@@ -111,6 +112,7 @@
 }
 
 .labelRow {
+  flex-wrap: wrap;
   display: flex;
   align-items: center;
   gap: 9px;
@@ -119,7 +121,7 @@
 
 .label {
   color: var(--navy);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
 }
 
@@ -130,7 +132,7 @@
   min-height: 21px;
   padding: 2px 7px;
   border-radius: 4px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -148,7 +150,7 @@
   min-height: 21px;
   margin: -3px 0 8px;
   color: #6b777d;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
 }
 
@@ -195,7 +197,7 @@
 .counter {
   margin: 6px 1px 0;
   color: #78837e;
-  font-size: 12px;
+  font-size: 14px;
   text-align: right;
 }
 
@@ -221,7 +223,7 @@
   background: #f5f8f2;
   color: var(--green);
   cursor: pointer;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -242,7 +244,7 @@
 .fileSize {
   margin-left: 12px;
   color: #6c7772;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .previewGrid {
@@ -277,7 +279,7 @@
   background: rgba(11, 49, 93, 0.88);
   color: #fff;
   cursor: pointer;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .success,
@@ -285,7 +287,7 @@
   margin: 28px 0 0;
   padding: 13px 16px;
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.7;
   text-align: center;
@@ -304,7 +306,7 @@
 .privacyNote {
   margin: 30px 0 0;
   color: #65716d;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   text-align: center;
 }
@@ -321,7 +323,7 @@
   border-radius: 999px;
   cursor: pointer;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   transition:
     transform 0.2s,
@@ -348,7 +350,7 @@
 
 .submitButton {
   display: inline-flex;
-  min-width: 280px;
+  min-width: min(280px, 100%);
   align-items: center;
   justify-content: center;
   gap: 10px;
@@ -396,7 +398,7 @@
 .contactNote p {
   margin: 0;
   color: #59645f;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.7;
 }
 

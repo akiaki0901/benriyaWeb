@@ -1,4 +1,5 @@
 .section {
+  font-size: 17px;
   --navy: #102a43;
   --teal: #176f76;
   --foam: #e5f4f5;
@@ -27,7 +28,7 @@
 }
 
 .heading p { margin: 8px 0 0; line-height: 1.7; }
-.heading .lead { font-size: clamp(17px, 2.25vw, 27px); font-weight: 700; }
+.heading .lead { font-size: clamp(19px, 2.52vw, 29px); font-weight: 700; }
 
 .eyebrow {
   display: flex;
@@ -35,7 +36,7 @@
   justify-content: center;
   gap: 14px;
   color: var(--teal);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: .23em;
 }
@@ -54,7 +55,7 @@
   box-shadow: 0 9px 0 #cdebed;
 }
 
-.wordmark { margin-bottom: 14px; font-size: 12px; font-weight: 800; }
+.wordmark { margin-bottom: 14px; font-size: 14px; font-weight: 800; }
 .wordmark strong { display: block; font: 700 36px Georgia, serif; letter-spacing: .08em; }
 
 .grid, .reasonGrid {
@@ -88,7 +89,7 @@
   border-radius: 999px;
   color: #fff;
   background: var(--teal);
-  font-size: clamp(13px, 1.4vw, 18px);
+  font-size: clamp(15px, 1.568vw, 20px);
   font-weight: 750;
 }
 
@@ -96,7 +97,7 @@
 .caseBody { display: flex; flex: 1; flex-direction: column; padding: 16px; }
 .caseBody h3 { margin: 0 0 15px; font-size: clamp(19px, 2vw, 26px); text-align: center; text-wrap: balance; }
 .caseBody ul { flex: 1; margin: 0; padding: 15px; border-radius: 12px; background: #f3f8f8; list-style: none; }
-.caseBody li { display: flex; gap: 8px; font-size: 15px; line-height: 1.6; }
+.caseBody li { display: flex; gap: 8px; font-size: 17px; line-height: 1.6; }
 .caseBody li + li { margin-top: 10px; }
 .caseBody li::before { color: var(--teal); content: "✓"; font-weight: 800; }
 .down { align-self: center; margin: 12px 0; border-inline: 12px solid transparent; border-top: 10px solid #75b6b9; }
@@ -104,7 +105,7 @@
 
 .serviceBody { position: relative; margin-top: -10px; padding: 12px 17px 20px; border-radius: 16px 16px 0 0; background: #fff; }
 .serviceBody h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 8px; font-size: clamp(17px, 2vw, 24px); }
-.serviceBody p, .reason p { margin: 0; font-size: 15px; line-height: 1.75; }
+.serviceBody p, .reason p { margin: 0; font-size: 17px; line-height: 1.75; }
 .icon { display: grid; width: 54px; height: 54px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: var(--foam); color: var(--teal); }
 .notice { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 26px 0 0; padding: 15px 20px; border-radius: 32px; background: var(--foam); font-weight: 800; }
 

@@ -23,7 +23,7 @@
   display: grid;
   grid-template-columns: minmax(140px, 24%) minmax(0, 1fr);
   border-bottom: 1px solid #dce2e9;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 

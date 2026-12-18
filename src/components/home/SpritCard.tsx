@@ -32,9 +32,9 @@ export default function SpritCard({
             src={image}
             width={380}
           />}
-          <h1>{title}</h1>
-          <h2>{subTitle}</h2>
-          <p>{descrption}</p>
+          <h2>{title}</h2>
+          <p className="subtitle">{subTitle}</p>
+          <p className="description">{descrption}</p>
           <div className="buttonArea">
             {next ? (
               <Link href={next}>
@@ -52,6 +52,7 @@ export default function SpritCard({
             flex-direction:column;
             align-items:center;
             max-width:380px;
+            min-width:0;
 
             background-color:white;
             border:2px solid rgba(224, 220, 220,0.7);
@@ -69,28 +70,32 @@ export default function SpritCard({
             justify-content: center;
           }
 
-          h1{
+          h2{
             font-size:28px;
             font-weight:600;
             padding:3px 0px 0px 3px;
             color:${color};
           }
 
-          h2{
-            font-size:17px;
+          .subtitle{
+            font-size:19px;
+            line-height:1.65;
             font-weight:500;
             margin:5px 16px;
             color:${color};
           }
 
-          p {
+          .description {
             padding:10px;
-            font-size:16px;
+            font-size:18px;
+            line-height:1.75;
             font-weight:500;
             color:black;
           }
           
           img {
+            max-width:100%;
+            height:auto;
             border-radius:10px;
             padding:2px;
           }

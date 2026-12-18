@@ -76,36 +76,40 @@ export default function HomeClient(){
           white-space: nowrap;
         }
         .subSlogan {
-          font-size:clamp(8px,4vw,22px);
+          font-size:clamp(16px,4.3vw,24px);
+          line-height:1.7;
+          text-align:center;
+          overflow-wrap:anywhere;
           font-weight:500;
-          white-space: nowrap;
+          white-space: normal;
         }
         .splitInner {
           display: grid;
           grid-template-columns: repeat(
             3,
-            minmax(360px, 380px)
+            minmax(0, 380px)
           );
           gap: 10px;
           margin-top:10px;
         }
 
         @media(
-          max-width: 700px
+          max-width: 1000px
         ){
           .splitInner {
+            width:min(100%, 420px);
             display:flex;
             flex-direction:column;
           }  
         }
         
         .container {
+          width:100%;
+          min-width:0;
+          padding-inline:12px;
           display:flex;
           flex-direction:column;
           align-items:center;
-        }
-        
-        
         }
       `}
       </style>
